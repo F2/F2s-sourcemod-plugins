@@ -127,7 +127,7 @@ Release notes:
 - Added support for the civilian class in TF2 Classified - by Xinayder
 
 
----- 3.1.0 (26/11/2026) ----
+---- 3.1.0 (04/12/2026) ----
 - Log attacker and victim positions on damage events
 
 
